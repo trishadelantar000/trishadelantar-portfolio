@@ -1,4 +1,4 @@
-# Bryl Lim Portfolio
+# Trisha DelantarPortfolio
 
 A responsive portfolio built with React, Vite, TypeScript, Tailwind CSS, and Lucide icons.
 
@@ -36,6 +36,3 @@ src/
     └── TechStackPage.tsx         # Tech stack page
 ```
 
-The sidebar contains only Gear, Resources, and Tech Stack. The three numbered sections remain on the homepage. Hash-based navigation is used so the page links work on static hosting such as GitHub Pages.
-
-Update the sample social URLs, email address, portfolio content, gear details, and resources with your own information.
