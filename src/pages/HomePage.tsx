@@ -8,7 +8,10 @@ export default function HomePage() {
     <section className="hero section-wrap">
       <div className="hero-visual">
         <div className="portrait-frame">
-          <img src="/trisha.jpg" alt="Portrait of Trisha Delantar" />
+          <img
+            src={`${import.meta.env.BASE_URL}trisha.jpg`}
+            alt="Portrait of Trisha Delantar"
+          />
         </div>
       </div>
 
@@ -17,7 +20,7 @@ export default function HomePage() {
         <h2>A Student Developer</h2>
         <p className="intro">I'm a second year Computer Science student at Catanduanes State University. I build my ideas to life with code, and these days I'm interested in application development.</p>
         <div className="hero-tags"><span>learn to earn</span><span>live, laugh, love</span></div>
-        
+
         <a className="scroll-link" href="#hobbies">Scroll to explore <ArrowDown size={15} /></a>
       </div>
     </section>

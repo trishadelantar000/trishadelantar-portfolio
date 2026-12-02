@@ -10,23 +10,23 @@ type GearItem = {
 const gear: GearItem[] = [
   {
     title: 'Laptop',
-    detail: 'GIGABYTE GAMING A16 CMH',
-    image: '/gear/laptop.png',
+    detail: 'My everyday laptop for coding and schoolwork.',
+    image: `${import.meta.env.BASE_URL}gear/laptop.png`,
   },
   {
     title: 'Monitor',
-    detail: 'SOON',
-    image: '/gear/monitor.png',
+    detail: 'A larger display for working and multitasking.',
+    image: `${import.meta.env.BASE_URL}gear/monitor.png`,
   },
   {
     title: 'Keyboard',
-    detail: 'METOO Z55',
-    image: '/gear/keyboard.png',
+    detail: 'My keyboard for everyday typing and coding.',
+    image: `${import.meta.env.BASE_URL}gear/keyboard.png`,
   },
   {
     title: 'Mouse',
-    detail: 'SMAILWOLF M3 PRO',
-    image: '/gear/mouse.png',
+    detail: 'A mouse I use for navigation and daily tasks.',
+    image: `${import.meta.env.BASE_URL}gear/mouse.png`,
   },
 ]
 
@@ -34,13 +34,15 @@ function GearCard({ item }: { item: GearItem }) {
   return (
     <article className="gear-card gear-photo-card">
       <div className="gear-photo">
-        <img
-          src={item.image}
-          alt={item.title}
-          onError={(event) => {
-            event.currentTarget.style.display = 'none'
-          }}
-        />
+        {item.image && (
+          <img
+            src={item.image}
+            alt={item.title}
+            onError={(event) => {
+              event.currentTarget.style.display = 'none'
+            }}
+          />
+        )}
       </div>
 
       <div className="gear-info">
