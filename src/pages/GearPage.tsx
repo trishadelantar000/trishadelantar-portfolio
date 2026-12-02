@@ -15,7 +15,7 @@ const gear: GearItem[] = [
   },
   {
     title: 'Monitor',
-    detail: 'SOON.',
+    detail: 'SOON',
     image: `${import.meta.env.BASE_URL}gear/monitor.png`,
   },
   {
