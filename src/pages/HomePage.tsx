@@ -33,7 +33,7 @@ export default function HomePage() {
 
     <footer className="site-footer section-wrap">
       <div><span className="footer-kicker">Are you loaded?</span><h2>Let’s make<br /><em>something cool.</em></h2></div>
-      <a className="contact-link" href="mailto:hello@example.com">Get in touch <ArrowUpRight size={16} /></a>
+      <a className="contact-link" href="trishadelantar6@gmail.com">Get in touch <ArrowUpRight size={16} /></a>
       <div className="footer-bottom"><span>CC104 Final Project</span><a href="#home">Back to top ↑</a></div>
     </footer>
   </div>
