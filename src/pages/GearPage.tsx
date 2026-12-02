@@ -9,7 +9,7 @@ type GearItem = {
 
 const gear: GearItem[] = [
   {
-    title: 'Laptop',
+    title: 'GIGABYTE GAMING A16 ',
     detail: 'My everyday laptop for coding and schoolwork.',
     image: `${import.meta.env.BASE_URL}gear/laptop.png`,
   },
@@ -19,12 +19,12 @@ const gear: GearItem[] = [
     image: `${import.meta.env.BASE_URL}gear/monitor.png`,
   },
   {
-    title: 'Keyboard',
+    title: 'METOO Z55',
     detail: 'My keyboard for everyday use.',
     image: `${import.meta.env.BASE_URL}gear/keyboard.png`,
   },
   {
-    title: 'Mouse',
+    title: 'SMAILWOLF M3 PRO',
     detail: 'A mouse I use for gaming and daily tasks.',
     image: `${import.meta.env.BASE_URL}gear/mouse.png`,
   },
