@@ -1,6 +1,4 @@
-
 import type { ReactNode } from 'react'
-import { Camera, Gamepad2, Headphones, PartyPopper } from 'lucide-react'
 import SectionHeading from '../SectionHeading'
 
 function HobbyCard({ icon, title, description }: { icon: ReactNode; title: string; description: string }) {

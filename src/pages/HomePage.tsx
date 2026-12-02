@@ -1,5 +1,3 @@
-
-import { ArrowDown, Sparkles, ArrowUpRight } from 'lucide-react'
 import HobbiesSection from '../components/sections/HobbiesSection'
 import ProjectsSection from '../components/sections/ProjectsSection'
 import ExperienceSection from '../components/sections/ExperienceSection'
