@@ -20,12 +20,12 @@ const gear: GearItem[] = [
   },
   {
     title: 'Keyboard',
-    detail: 'My keyboard for everyday typing and coding.',
+    detail: 'My keyboard for everyday use.',
     image: `${import.meta.env.BASE_URL}gear/keyboard.png`,
   },
   {
     title: 'Mouse',
-    detail: 'A mouse I use for navigation and daily tasks.',
+    detail: 'A mouse I use for gaming and daily tasks.',
     image: `${import.meta.env.BASE_URL}gear/mouse.png`,
   },
 ]
