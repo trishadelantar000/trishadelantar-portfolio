@@ -1,3 +1,4 @@
+import { Gamepad2, PartyPopper, Headphones } from 'lucide-react'
 import type { ReactNode } from 'react'
 import SectionHeading from '../SectionHeading'
 
